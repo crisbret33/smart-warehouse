@@ -1,0 +1,15 @@
+# Python compilados
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales (ajusta el nombre si tu carpeta se llama distinto)
+venv/
+env/
+.env
+
+# Configs de IDEs
+.vscode/
+.idea/
+
+# Modelos entrenados
+#*.pth
